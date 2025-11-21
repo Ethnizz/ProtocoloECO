@@ -1,0 +1,136 @@
+/* ESTILO DE TERMINAL REGENTE - PROTOCOLO ARCA (c. 2400) */
+
+body {
+    background-color: #0A0C10; /* Negro-azulado muy oscuro */
+    color: #C0C5D1; /* Texto principal - Gris claro */
+    font-family: 'Roboto Mono', monospace; /* Fuente de terminal, limpia */
+    font-size: 16px;
+    line-height: 1.7;
+    margin: 0;
+    padding: 20px;
+}
+
+.manual-container {
+    max-width: 900px;
+    margin: 40px auto;
+    border: 1px solid #2a2f45; /* Borde sutil */
+    background-color: #10141c; /* Fondo del panel ligeramente más claro */
+    box-shadow: 0 0 15px rgba(52, 152, 219, 0.1); /* Brillo sutil */
+}
+
+header {
+    padding: 20px 30px;
+    border-bottom: 1px solid #FF4136; /* Línea roja de clasificación */
+    background-color: #1a1f2b;
+}
+
+.classification {
+    color: #FF4136; /* Rojo de Alerta */
+    font-weight: 700;
+    font-size: 0.9em;
+    letter-spacing: 1px;
+}
+
+h1 {
+    color: #FFFFFF;
+    margin: 10px 0 0 0;
+    font-size: 2em;
+}
+
+section {
+    /* El padding se mueve al .section-content */
+    padding: 0 30px; 
+    border-bottom: 1px dashed #2a2f45; /* Separador de sección */
+}
+section:last-child {
+    border-bottom: none;
+}
+
+
+h2 {
+    color: #3498db; /* Azul de interfaz */
+    border-bottom: 1px solid #2a2f45;
+    padding: 20px 0 15px 0; /* Añadimos padding vertical al título */
+    margin-top: 0;
+    letter-spacing: 0.5px;
+    cursor: pointer; /* Indica que es clicable */
+    transition: color 0.2s ease-out;
+}
+
+h2:hover,
+h2.active-title {
+    color: #FFFFFF; /* Se ilumina al pasar el mouse o al estar activo */
+}
+
+
+h3 {
+    color: #C0C5D1;
+    font-weight: 700;
+    margin-top: 25px;
+}
+
+/* --- ESTILO DEL CONTENIDO DESPLEGABLE --- */
+
+.section-content {
+    display: none; /* Oculto por defecto */
+    padding: 20px 0; /* Padding interno del contenido */
+}
+
+
+p {
+    margin-bottom: 15px;
+}
+
+/* --- Clases de énfasis --- */
+
+.keyword {
+    color: #3498db; /* Azul de interfaz */
+    font-weight: 700;
+}
+
+.highlight {
+    color: #e6c56d; /* Dorado/Amarillo de énfasis */
+    font-weight: 700;
+}
+
+.directive-primary {
+    font-style: italic;
+    color: #C0C5D1;
+    border-left: 3px solid #3498db;
+    padding-left: 15px;
+    margin-top: 20px;
+}
+
+.data-corrupted {
+    color: #FF4136;
+    background-color: #332020;
+    padding: 2px 5px;
+    font-size: 0.85em;
+    font-weight: 700;
+}
+
+/* --- Listas --- */
+
+ul, ol {
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 10px;
+}
+
+li strong {
+    color: #C0C5D1; /* Blanco para los títulos de la lista */
+}
+
+/* --- Pie de página --- */
+
+.footer-note {
+    font-style: italic;
+    font-size: 1.1em;
+    text-align: center;
+    color: #e6c56d;
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #2a2f45;
+}
